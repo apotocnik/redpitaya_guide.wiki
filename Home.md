@@ -4,4 +4,4 @@ On this wiki you can find technical details for some of the projects
 
 
 
-* Averager
+* [[Averager]]
