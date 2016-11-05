@@ -15,5 +15,5 @@ start address: 0x4000_0000
 ##Status - input##
 
 0x4200_0008
-bit 1: trigger
-bit 2: finish 
+* bit 1: trigger
+* bit 2: finish 
