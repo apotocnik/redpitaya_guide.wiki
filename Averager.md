@@ -1,4 +1,5 @@
 #Version#
+* averager_v0.16.bit ... DAC with 125MHz/4 = 31.25 MHz
 * averager_v0.15.bit ... DAC with 125MHz/128 = 0.9765625 MHz
 * averager_v0.14.bit ... DAC with 125MHz/32  = 3.90625 MHz
 * averager_v0.13.bit ... LED status shows samples and finish, data_in is ADC data
