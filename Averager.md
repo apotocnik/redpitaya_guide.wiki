@@ -1,5 +1,6 @@
 #Version#
-* averager_v0.14.bit ... DAC with two channels, one at 125MHz/124, and the other 125MHz/4
+* averager_v0.15.bit ... DAC with 125MHz/128 = 0.9765625 MHz
+* averager_v0.14.bit ... DAC with 125MHz/32  = 3.90625 MHz
 * averager_v0.13.bit ... LED status shows samples and finish, data_in is ADC data
 * averager_v0.12.bit ... improved sample_hold.v module, now it is not writing to unknown address, faster by 1 clk, data_in set to 1
 * averager_v0.11.bit ... removed obsolete FIFO after ADC
