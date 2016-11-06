@@ -20,7 +20,7 @@
 * bits 8:15  : NSAMPLES
 * bits 16:23 : NAVERAGES
 * bits 24:24 : reset
-* bits 25:31 : free
+* bits 25:31 : DDS clk selector
 
 0x4200_0008
 * bits 7:0   : N/A reserved for input
