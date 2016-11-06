@@ -5,6 +5,9 @@
 
 #Memory addresses#
 
+##Data##
+0x4000_0000 - 0x4000_0FFF (range: 4k ... 1024 x 32bit )
+
 ##Configuration - output##
 
 0x4200_0000
@@ -14,12 +17,15 @@
 * bits 24:24 : reset
 * bits 25:31 : free
 
-##Data##
-start address: 0x4000_0000 - 0x4000_0FFF (range: 4k)
-
+0x4200_0008
+* bits 7:0   : N/A reserved for input
+* bits 8:15  : free
+* bits 16:23 : free
+* bits 24:31 : free
 
 ##Status - input##
 
 0x4200_0008
 * bit 1: trigger
 * bit 2: finish 
+* bit 3:7: free
