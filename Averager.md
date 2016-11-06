@@ -1,4 +1,5 @@
 #Version#
+* averager_v0.12.bit ... improved sample_hold module, now it is not writing to unknown address, faster by 1 clk
 * averager_v0.11.bit ... removed obsolete FIFO after ADC
 * averager_v0.10.bit ... the first implementation with ADC, averager, 1 MHz DAC and control registers for NSAMPLES, NAVERAGES, TIMING
 
@@ -26,6 +27,6 @@
 ##Status - input##
 
 0x4200_0008
-* bit 1: trigger
+* bit 1: trigger (clk*(25-Set Trigger))
 * bit 2: finish 
 * bit 3:7: free
