@@ -1,5 +1,5 @@
 #Version#
-* averager_v0.17.bit ... Added DDS divition factor for arbitrary DDS frequency scaling
+* averager_v0.17.bit ... DAC with 125MHz/8 = 15.625 MHz
 * averager_v0.16.bit ... DAC with 125MHz/4 = 31.25 MHz
 * averager_v0.15.bit ... DAC with 125MHz/128 = 0.9765625 MHz
 * averager_v0.14.bit ... DAC with 125MHz/32  = 3.90625 MHz
