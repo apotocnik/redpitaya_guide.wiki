@@ -17,6 +17,6 @@
 
 ##Status - input##
 
-0x4300_0000
+0x4300_0008
 * bit 1: finish
 * bit 7:2 : free
