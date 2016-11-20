@@ -1,5 +1,10 @@
 #Version#
-* averager_v1.00.bit ... First draft
+* averager_v1.04.bit ... simple DDC, two averagers
+* averager_v1.04.bit ... simple DDC
+* averager_v1.03.bit ... DAC switch DAC frequency: 31.25 MHz
+* averager_v1.02.bit ... DAC frequency: 31.25 MHz
+* averager_v1.01.bit ... True ADC input, DAC frequency: 1.953125 MHz
+* averager_v1.00.bit ... Averager.v has artificial input of sample and initial values of nsamples-sample
 
 
 #Memory addresses#
