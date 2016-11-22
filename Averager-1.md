@@ -21,6 +21,10 @@
 * bits 23:16 : NSAMPLES
 * bits 31:24 : NAVERAGES
 
+0x4200_0008
+* bits 15:8  : Nboxcar, nor N = 0, boxcar reset and output = direct signal
+* bits 17:16 : DDC control: 0 = direct signal, 1 = DDC, 2 = 0, 3 = 1
+
 ##Status - input##
 
 0x4300_0008
