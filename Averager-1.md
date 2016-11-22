@@ -1,4 +1,5 @@
 #Version#
+* averager_v1.07.bit ... added new boxcar filter
 * averager_v1.06.bit ... added boxcar filter
 * averager_v1.05.bit ... simple DDC, two averagers
 * averager_v1.04.bit ... simple DDC
