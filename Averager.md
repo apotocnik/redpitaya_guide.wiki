@@ -1,3 +1,15 @@
+#Quick Instructions#
+* Make sure that all the cores are created in Vivado. To do so source make_course.tcl in the base folder
+* Correct make_project.tcl and source it in the base folder.
+
+#Quick Description#
+* DAC is constantly running at 3.90625 MHz.
+* Trigger is obtained from the binary counter and bit position selector based on the Trigger selector from GPIO. Trigger selector = 0 gives trigger frequency of cca. 1 second. Trigger selector = 15 works well for the averager.
+* Averager: After reset is released, averager waits for the positive edge of the trigger. Once the trigger is detected averager measures NSAMPLES points with full 125 Mbit/s rate. With the next trigger again NSAMPLES are measured and added to the previous set in the BRAM memory. This is repeated NAVERAGES-times after which finish bit is asserted. A new measurement can be started only after new reset has been set.
+* Server program must be compiled and executed on the Red Pitaya Linux. It waits for the configuration data and start signal from the client. When the measurement is finished server sends NSAMPLES of data to the client.
+* Client is a Qt python program running on any machine in the network. It has a user interface were one can set Servers IP address, log2(NSAMPLES), log2(NAVERAGES) and Trigger selector. Measurement is started by pressing the Start button. The client can be run from any Qt python console. I use PythonXY distribution which installs all the necessary python packages including Spyder, Qt IPython, etc.
+
+
 #Memory addresses#
 
 ##Data##
