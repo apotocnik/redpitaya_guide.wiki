@@ -1,6 +1,6 @@
 #Quick Instructions#
-* Make sure that all the cores are created in Vivado. To do so source make_course.tcl in the base folder
-* Correct make_project.tcl and source it in the base folder.
+* Make sure that all the cores are created in Vivado. To do so source make_course.tcl in the base folder in Vivado.
+* Adjust make_project.tcl file and source it in the base folder.
 
 #Quick Description#
 * DAC is constantly running at 3.90625 MHz.
